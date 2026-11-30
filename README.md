@@ -2,7 +2,9 @@
 
 Dự án phát triển mạch điều khiển cầu nối trung gian (Hardware Gateway) thời gian thực giữa máy tính điều khiển cấp cao (Ubuntu / ROS / ROS 2) và Driver động cơ servo vi sai công nghiệp **ZLAC8015D** thông qua mạng Ethernet **W5500 (UDP)** và bus truyền thông công nghiệp **CANopen**.
 
-> 📖 **Dành cho AI Agent / Kỹ sư kế thừa dự án:** Xem chi tiết kiến trúc, các "hố sâu" đã xử lý và cẩm nang bắt bệnh tại: **[AGENT_HANDOVER_GUIDE.md](AGENT_HANDOVER_GUIDE.md)**.
+> 📖 **Dành cho AI Agent / Kỹ sư kế thừa dự án:**
+> - Tài liệu kiến trúc toàn dự án & cẩm nang bắt bệnh: **[AGENT_HANDOVER_GUIDE.md](AGENT_HANDOVER_GUIDE.md)**
+> - Tài liệu chuyên sâu phần cứng & Firmware STM32: **[STM32_TECHNICAL_GUIDE.md](STM32_TECHNICAL_GUIDE.md)**
 
 ---
 

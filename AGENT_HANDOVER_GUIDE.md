@@ -78,6 +78,7 @@ Can_test_motor/
 │   ├── ole_lidar.launch.py          # [STANDALONE DEBUG] Test riêng OLE LiDAR + filter
 │   ├── lidar.launch.py              # [STANDALONE DEBUG] Test tổng hợp LiDAR
 │   └── legacy/                      # Launch cũ (teleop.launch.py, teleop_robot.launch.py)
+├── STM32_TECHNICAL_GUIDE.md         # [TÀI LIỆU STM32] Chi tiết phần cứng, sơ đồ chân I/O, CANopen & Firmware STM32
 ├── AGENT_HANDOVER_GUIDE.md          # Tài liệu này (Living Document - kim chỉ nam cho Agent)
 └── README.md                        # Hướng dẫn đấu dây phần cứng và tài liệu kỹ thuật
 ```
